@@ -31,7 +31,7 @@ class Product {
 }
 
 class StoreApi {
-  static  base = 'https://sabzarin.ir/wp-json/wc/v3/products';
+   final String base = 'https://sabzarin.ir/wp-json/wc/v3/products';
   Future<List<Product>> products() async {
     final key =  String.fromEnvironment('WC_CONSUMER_KEY');
     final secret =  String.fromEnvironment('WC_CONSUMER_SECRET');
